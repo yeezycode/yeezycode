@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="89" height="20" role="img" aria-label="ChromaDB">
+  <title>ChromaDB</title>
+  <rect width="89" height="20" fill="#c24c22"/>
+  <g fill="white" transform="translate(5 5)">
+    <circle cx="5" cy="5" r="5"/>
+    <circle cx="10" cy="5" r="5" fill="#ffd9be"/>
+    <path d="M5 5a5 5 0 0 1 5-5v5zm5 0a5 5 0 0 1-5 5V5z" fill="#f69763"/>
+  </g>
+  <text x="540" y="140" textLength="600" transform="scale(.1)" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="110" text-rendering="geometricPrecision" fill="white">ChromaDB</text>
+</svg>
