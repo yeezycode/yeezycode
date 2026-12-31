@@ -1,6 +1,6 @@
 ![SHAOYE · ResearchFlow and YEEZY](assets/kanagawa.gif)
 
-I’ve built two AI agents so far — one to help me read research papers in depth and one to help me write and test code.
+I built [ResearchFlow](https://research.yeagent.bond/) to help me read and compare research papers, and [YEEZY](https://yeagent.bond/) to help me write and test code.
 
 ### My tech stack
 
@@ -23,6 +23,10 @@ I’ve built two AI agents so far — one to help me read research papers in dep
 ### ResearchFlow · Research Agent
 
 ResearchFlow breaks a question into smaller parts, searches across papers, and checks each claim against its sources. Click a citation to see the supporting passage highlighted in the original PDF.
+
+**Want to try ResearchFlow?** Sign up, connect a language model with your own API key, and upload a PDF.
+
+<https://research.yeagent.bond/>
 
 ### YEEZY · Coding Agent
 
